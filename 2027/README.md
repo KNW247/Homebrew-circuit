@@ -31,3 +31,9 @@ The 2026 pages read several pre-summed Fetch CSVs. The 2027 pages need to read t
 - [ ] Methodology: say HMs earn no points, add a tie rule.
 - [ ] Prize opt-in page: link the 2027 form (link is on the sheet's Instructions tab).
 - [ ] Remove the noindex tags, link /2027/ from the root homepage, update sitemap.xml.
+
+## Export feed (published 2026-12-08)
+
+https://docs.google.com/spreadsheets/d/e/2PACX-1vTVumEe0RvxCRRX5GwpEBZJJFUqmNOpw2ZVDHqu8I7bxM1I9lUWtRgWxAp1pw4zaKB3fD_J_UkKk-JE/pub?gid=90003&single=true&output=csv
+
+Only the Export tab is published (Preview, Name Check etc. return 403).
